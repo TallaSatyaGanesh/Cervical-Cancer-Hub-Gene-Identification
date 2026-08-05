@@ -131,3 +131,6 @@ https://github.com/TallaSatyaGanesh
 LinkedIn:
 https://www.linkedin.com/in/talla-satya-ganesh-0a26842ba/
 
+## Last Updated
+August 2026 - Updated README for GitHub learning.
+
