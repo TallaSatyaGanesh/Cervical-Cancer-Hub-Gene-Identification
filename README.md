@@ -6,7 +6,7 @@ This project presents a machine learning-based framework for identifying potenti
 
 The workflow integrates feature selection, network analysis, and machine learning to discover biologically significant genes and evaluate their potential as biomarkers for cervical cancer diagnosis and therapeutic research.
 
----
+-----
 ## 📊 Project Workflow
 
 The complete workflow of the proposed framework is shown below.
